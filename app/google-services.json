@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349017661596",
+    "project_id": "fir-pam-cd744",
+    "storage_bucket": "fir-pam-cd744.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349017661596:android:5ce11325efbd45eb36cd59",
+        "android_client_info": {
+          "package_name": "com.example.p14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvjHNg0LxH3kP_XMXWYE0tw6YLrdUuIWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
